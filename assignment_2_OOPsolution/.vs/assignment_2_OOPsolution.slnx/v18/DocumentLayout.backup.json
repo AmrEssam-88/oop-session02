@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\courses\\route course back-end.Net\\assignments\\assignment_OOP\\assignment_2_ OOP\\assignment_2_OOPsolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12375611-8352-4933-0362-3F43EAA34F21}|assignment_2_OOP\\assignment_2_OOP.csproj|d:\\courses\\route course back-end.net\\assignments\\assignment_oop\\assignment_2_ oop\\assignment_2_oopsolution\\assignment_2_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12375611-8352-4933-0362-3F43EAA34F21}|assignment_2_OOP\\assignment_2_OOP.csproj|solutionrelative:assignment_2_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\courses\\route course back-end.Net\\assignments\\assignment_OOP\\assignment_2_ OOP\\assignment_2_OOPsolution\\assignment_2_OOP\\Program.cs",
+              "RelativeDocumentMoniker": "assignment_2_OOP\\Program.cs",
+              "ToolTip": "D:\\courses\\route course back-end.Net\\assignments\\assignment_OOP\\assignment_2_ OOP\\assignment_2_OOPsolution\\assignment_2_OOP\\Program.cs*",
+              "RelativeToolTip": "assignment_2_OOP\\Program.cs*",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAowCUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:14:31.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
